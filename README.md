@@ -2,6 +2,13 @@
 
 A single-file, self-contained Lean proof that π + e is irrational, adapted from OpenAI's math repository.
 
+## Proof statement
+
+```lean4
+theorem irrational_pi_add_e : Irrational (Real.pi + Real.exp 1) := by
+  sorry
+```
+
 ## Getting started
 
 With [`elan`](https://github.com/leanprover/elan) installed, run the following from the repository root:
