@@ -14,3 +14,7 @@ lake build --wfail
 The first command downloads the prebuilt Mathlib cache, and the second compiles the proof. The `--wfail` flag makes the build fail on any warning. `elan` installs the required Lean toolchain automatically.
 
 On a low- to mid-range laptop, the build takes about 35 minutes, with peak memory usage of about 12 GB. We recommend a machine with at least 16 GB.
+
+## AI disclosure
+
+The proof was produced entirely by AI, with a human directing and reviewing the work.
