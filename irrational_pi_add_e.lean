@@ -22627,7 +22627,7 @@ def splits (l : List α) : Finset (List α × List α) :=
   rw [splits, Finset.mem_image]
   constructor
   · rintro ⟨_, _, h⟩; cases h; simp
-  · rintro rfl; exact ⟨x.length, by simp [Nat.lt_succ_iff], by simp⟩
+  · rintro rfl; exact ⟨x.length, by simp, by simp⟩
 
 @[simp] theorem splits_nil : splits ([] : List α) = {([], [])} := by
   classical
@@ -26114,8 +26114,8 @@ variable (b : Basis i R M) (c : Basis i R N) (d : Basis i R P)
 def toGL : GL i R where
   val := toMatrix b c e.toLinearMap
   inv := toMatrix c b e.symm.toLinearMap
-  val_inv := by rw [← toMatrix_comp]; simp [toMatrix_id]
-  inv_val := by rw [← toMatrix_comp]; simp [toMatrix_id]
+  val_inv := by rw [← toMatrix_comp]; simp
+  inv_val := by rw [← toMatrix_comp]; simp
 
 @[simp] lemma toGL_refl : toGL b b (LinearEquiv.refl R M) = 1 :=
   Units.ext (toMatrix_id b)
@@ -38246,7 +38246,7 @@ namespace Sh
 
 end Sh
 
-open Sh
+open _root_.OAI.NumberTheory.Transcendence.SC.Sh
 
 @[expose] def collapse (n : ℕ) : ⦋n⦌ ⟶ ⦋0⦌ := SimplexCategory.const _ _ 0
 
@@ -104735,7 +104735,7 @@ theorem ExpSeparation.assemblyStep (height : HeightInput) (sep : LWSeparation) :
   have le := bound (Arith.height (-1:qbar) + Arith.height κ) (by positivity)
     (fun b => cond b (-1) κ)
     (by rintro (_|_); exact le_max_of_le_left hκ; exact le_max_right ..)
-    (by rintro (_|_) <;> simp [hn,hk,height.nonneg 1])
+    (by rintro (_|_) <;> simp [hk,height.nonneg 1])
     ⟨true, by simp⟩
   refine le_trans ?_ (le.trans ?_)
   · apply Real.exp_le_exp.mpr
@@ -137153,7 +137153,7 @@ namespace OAI.NumberTheory.Transcendence.Tensor
 
 namespace Robust.Label
 
-open Grid
+open _root_.OAI.NumberTheory.Transcendence.Tensor.Robust.Grid
 
 variable (t : Label) {R : ℕ}
 
