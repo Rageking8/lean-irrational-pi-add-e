@@ -1,7 +1,8 @@
 # Lean irrational π + e
 
-A single-file, self-contained Lean proof that π + e is irrational, adapted from
-OpenAI's math repository.
+A single-file Lean proof that π + e is irrational, with Mathlib as its only
+dependency, adapted from
+[OpenAI's math repository](https://github.com/openai/math).
 
 ## Proof statement
 
