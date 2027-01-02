@@ -8,4 +8,8 @@ rev = "v4.34.1"
 
 [[lean_lib]]
 name = "irrational_pi_add_e"
-leanOptions = { Elab.async = false }
+leanOptions = [
+  { name = "Elab.async", value = false },
+  { name = "linter.style.longLine", value = true },
+  { name = "linter.style.longLine.maxLineLength", value = 80 },
+]
