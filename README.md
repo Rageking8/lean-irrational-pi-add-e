@@ -4,6 +4,14 @@ A single-file Lean proof that π + e is irrational, with Mathlib as its only
 dependency, adapted from
 [OpenAI's math repository](https://github.com/openai/math).
 
+OpenAI's Lean development proves something much stronger: the full
+[Schanuel conjecture over ℂ](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/docs/382.md).
+In particular, π and e are algebraically independent, meaning they satisfy no
+nonzero polynomial equation with rational coefficients. The irrationality of π +
+e is a much weaker consequence, and it is the only result this repository is
+concerned with. We therefore keep only the parts of the original development
+needed to prove it.
+
 ## Proof statement
 
 This is the theorem being proved, where `Real.exp 1` is e. Here `sorry` stands
