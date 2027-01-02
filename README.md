@@ -39,6 +39,12 @@ installs the required Lean toolchain automatically.
 On a low- to mid-range laptop, the build takes about 35 minutes, with peak
 memory usage of about 12 GB. We recommend a machine with at least 16 GB.
 
+## Style
+
+Lines must not exceed 80 characters, except for URLs that cannot be wrapped. For
+the Lean proof, the Mathlib linter warns about any line over this limit, and
+`--wfail` turns those warnings into build failures.
+
 ## AI disclosure
 
 The proof was produced entirely by AI, with a human directing and reviewing the
