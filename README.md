@@ -5,6 +5,9 @@ OpenAI's math repository.
 
 ## Proof statement
 
+This is the theorem being proved, where `Real.exp 1` is e. Here `sorry` stands
+in for the full proof in [`irrational_pi_add_e.lean`](irrational_pi_add_e.lean):
+
 ```lean4
 theorem irrational_pi_add_e : Irrational (Real.pi + Real.exp 1) := by
   sorry
